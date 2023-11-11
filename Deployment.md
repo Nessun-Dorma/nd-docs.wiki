@@ -1,4 +1,4 @@
-# Nessun Dorma - Deployment Docs - Draft
+# Nessun Dorma - Deployment Docs
 
 ## Overview
 
