@@ -1,5 +1,3 @@
-# Nessun Dorma - Deployment Docs
-
 ## Overview
 
 ![Nessun Dorma - Komonentendiagram](https://raw.githubusercontent.com/Nessun-Dorma/nd-docs/main/images/nd-system-plan.png)
