@@ -13,11 +13,6 @@
 
 **Putzini Programm auf dem PC schliessen**
 
-**NDSim**
-
-- Disconnect Robot
-- NDSim schliessen
-
 **operator website schliessen**
 - browserfenster schliessen
 
@@ -27,10 +22,10 @@
 
 **PC herunterfahren**
 
-- wenn Pinsel abmontiert, dann Arka in die Transport Position fahren
+- wenn Pinsel abmontiert, dann Arka in die Transport Position fahren (via NDSim)
+- Disconnect Robot
+- NDSim schliessen
 - PC herunterfahren
-
-### Arka herunterfahren
 
 ### Putzini ausmachen
 
@@ -40,6 +35,8 @@
 - Putzini verstauen
 
 ## Arka abbauen
+
+### Arka herunterfahren
 
 - alle Dinge passieren jetzt am smartpad
 - Betriebsmodus wechseln von "Ext" auf "T1"
