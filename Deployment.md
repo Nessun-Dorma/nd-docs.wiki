@@ -52,8 +52,37 @@ Wenn man die Laser anschliessen will, dann bitte Sebastian kontaktieren. Ich ken
 
 
 ### Putzini
+- Anker für Putzini in vier Ecken des Raumes an Mikrofonständer geklebt aufstellen. Beschriftung hinten beachten die Maße sind dem Bühnenplan vor Ort zu entnehmen und unbedingt einzuhalten.
+- Vor jeder Vorstellung Akku laden
+- Bluetooth-Box einbauen (Klinke-Kabel anschließen und Box einschalten), Box nicht direkt an der Kastenwand platzieren, sondern etwas abstand zum Gewindestab lassen
+- Putzini schließen, dabei auf Kabel achten
+- Putzini über Kippschalter einschalten
+- Motoren über Taster einschalten (ansteigende Tonfolge erklingt)
 
-- das wissen Robert und Sebastian am besten
+In ANACONDA POWERSHELL 1
+- `cd .\nessundorma\`
+- `python.exe .\plotLive.py`
+
+In ANACONDA POWERSHELL 2
+- `cd .\nessundorma\`
+- `python.exe .\music_via_mqtt.py`
+
+In Konsole Putzini
+- `cd nessundorma`
+- 
+
+#### Aruco Marker Kalibrieren
+- NoMachine starten
+- Konsole Putzini: `sudo /usr/NX/bin/nxserver --restart`
+- Konsole Putzini: `hover_manual.py`
+- NoMachine starten, mit Putzini verbinden
+- In NoMachine: Konsole starten
+	- `cd ~/nessundorma`
+	- `aruco_test live:0 -c microsoft.yml`
+	- Mit Kamerabild herumfahren und testen, ob die Marker erkannt werden
+	- Marker Matching starten: `mapper_from_video live microsoft.yml 0.183 -out essen -d ARUCO_MIP_16h3`
+	- ESC, dann sollte das Mapping erstellt werden
+	- wenn Mapping fertig, noch einmal ESC drücken
 
 
 
