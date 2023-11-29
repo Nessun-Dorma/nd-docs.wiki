@@ -69,7 +69,7 @@ In ANACONDA POWERSHELL 2
 
 In Konsole Putzini
 - `cd nessundorma`
-- 
+- `python3 hover.py`
 
 #### Aruco Marker Kalibrieren
 - NoMachine starten
