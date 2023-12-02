@@ -48,3 +48,12 @@
 - zuerst das blaue Druckluftkabel rausziehen
 - dann die beiden anderen Kabel an Arka abziehen
 
+### Verpacken
+
+Arka und die meisten der Komponenten werden in die silberne Box gepackt. Das sieht dann so aus:
+
+[[/images/arka-in-the-box.jpg|Arka in der Box]]
+
+Danach kann man die mitgelieferte dicke Pappe rauflegen und dann darauf die Transportboxen mit den Kleinteilen packen.
+
+[[/images/arka-in-the-box2.jpg|Arka in der Box]]
